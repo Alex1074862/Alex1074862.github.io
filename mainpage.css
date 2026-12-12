@@ -91,26 +91,31 @@
     padding-right: 273px;
     padding-left: 273px;
 }
-.body .quotes {
-    padding-right: 0px;
-    background-color: #2A3340;
-}
-.body h1 {
-}
 .quoteHeader {
     text-align: center;
 }
-.container .quotes .class {
+
+.body .container .quotes {
+    display: block;
+    background-color: #2A3340;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    flex: 1;
 }
+
+.body .container .otherQuote {
+    display: block;
+    background-color: #2A3340;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    flex: 1;
+}
+
 .quotesText {
     text-align: center;
     color: #FFFFFF;
-    background-color: #2A3340;
-}
-.quotestText {
-}
-.body .container .otherQuote {
-    background-color: #2A3340;
-    color: #FFFFFF;
-    text-align: center;
 }
