@@ -27,10 +27,6 @@
 .container {
 	display: flex;
 	justify-content: space-around;
-	margin-top: 0px;
-	margin-right: 0px;
-	margin-bottom: 0px;
-	margin-left: 0px;
 }
 .body .container .programmingWork {
 	color: white;
@@ -86,4 +82,35 @@
 }
 .nav nav .linkText {
 	color: white;
+}
+.AboutMe {
+    text-align: center;
+}
+.AboutMeText {
+    text-align: left;
+    padding-right: 273px;
+    padding-left: 273px;
+}
+.body .quotes {
+    padding-right: 0px;
+    background-color: #2A3340;
+}
+.body h1 {
+}
+.quoteHeader {
+    text-align: center;
+}
+.container .quotes .class {
+}
+.quotesText {
+    text-align: center;
+    color: #FFFFFF;
+    background-color: #2A3340;
+}
+.quotestText {
+}
+.body .container .otherQuote {
+    background-color: #2A3340;
+    color: #FFFFFF;
+    text-align: center;
 }
